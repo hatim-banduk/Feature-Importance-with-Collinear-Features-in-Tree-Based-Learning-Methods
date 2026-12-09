@@ -1,2 +1,2 @@
-# Feature-Importance-with-Collinear-Features-in-Tree-Based-Learning-Methods
-Comparing different tree based machine learning methods under different conditions to understand how collinear features behave
+### Feature-Importance-with-Collinear-Features-in-Tree-Based-Learning-Methods
+The Jupyter Notebook is very self explanatory. Hope you enjoy!
